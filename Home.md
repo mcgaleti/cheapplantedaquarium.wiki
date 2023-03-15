@@ -1,0 +1,13 @@
+13/Marco/2023
+- Largura da Pagina 650 -> 850
+- H1 4 rem
+- H2 3 rem
+- H3 2 rem
+- Text 1.5 rem
+- Menu 1.3 rem
+
+Spaces:
+H1  90
+H1 e H2 90
+Text e Image 70
+Between H3 70
