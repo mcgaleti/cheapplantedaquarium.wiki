@@ -11,3 +11,7 @@ H1  90
 H1 e H2 90
 Text e Image 70
 Between H3 70
+
+CSSs
+- Price:  .price-details-smaller {
+-          .calculators-main-page {
