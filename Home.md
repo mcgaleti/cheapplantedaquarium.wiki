@@ -6,6 +6,8 @@
 - Text 1.5 rem
 - Menu 1.3 rem
 
+Image Width 295 Height 256
+
 Spaces:
 H1  90
 H1 e H2 90
