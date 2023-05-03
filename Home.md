@@ -17,3 +17,8 @@ Between H3 70
 CSSs
 - Price:  .price-details-smaller {
 -          .calculators-main-page {
+
+
+
+
+Breadcrumbs: https://docs.generatepress.com/article/adding-breadcrumbs/#using-hooks-element
