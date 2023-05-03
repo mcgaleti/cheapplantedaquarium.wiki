@@ -22,3 +22,11 @@ CSSs
 
 
 Breadcrumbs: https://docs.generatepress.com/article/adding-breadcrumbs/#using-hooks-element
+
+**Talking about images**                         https://tinypng.com/  
+- For non-transparent backgrounds, JPEGs are the best.
+- Resize it: 
+- Compress it: 
+  - There are two main types of compression: lossy and lossless
+    - Lossy will discard some elements of the photo, but typically in a way that the human eye won’t notice.
+    - 
