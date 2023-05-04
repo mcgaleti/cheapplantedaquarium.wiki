@@ -6,7 +6,7 @@
 - Text 1.5 rem
 - Menu 1.3 rem
 
-Image Width 295 Height 256
+Image Width 295 Height 256 and size in Paint 1037 to 1205
 
 Spaces:
 H1  90
