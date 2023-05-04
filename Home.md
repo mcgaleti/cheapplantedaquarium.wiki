@@ -8,6 +8,8 @@
 
 Image Width 295 Height 256 and size in Paint 1037 to 1205
 
+Color Green #106e35
+
 Spaces:
 H1  90
 H1 e H2 90
