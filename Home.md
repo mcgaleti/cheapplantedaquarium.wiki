@@ -9,7 +9,7 @@
 Image Width 295 Height 256 and size in Paint 1037 to 1205
 Para o Discovery: Large images need to be at least 1200 px wid
 
-Use "Last updated"  Feb, 4 2019  letter small
+Use "Last updated"  Feb, 4 2019  letter small  colocar 20 espaco em cima e 20 em baixo
 
 Color Green #106e35
 
