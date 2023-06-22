@@ -1,4 +1,5 @@
 13/Marco/2023
+
 - Largura da Pagina 650 -> 850
 - H1 4 rem
 - H2 3 rem
@@ -24,9 +25,17 @@ CSSs
 -          .calculators-main-page {
 
 
+**Aumentando espaco entre itens de uma lista bullets.**
+you can add this CSS to your site to add some bottom margin to each of your list items:
+
+.entry-content ul li {
+    margin-bottom: 25px;
+}
+
+It will apply to all lists that are within your post content.
 
 
-Breadcrumbs: https://docs.generatepress.com/article/adding-breadcrumbs/#using-hooks-element
+**Breadcrumbs:** https://docs.generatepress.com/article/adding-breadcrumbs/#using-hooks-element
 
 **Talking about images**                         https://tinypng.com/  
 - For non-transparent backgrounds, JPEGs are the best.
