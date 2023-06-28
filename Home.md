@@ -46,5 +46,5 @@ It will apply to all lists that are within your post content.
     - 
 
 **Generate Press Cool Things**
-Sticky Post
-https://generatepress.com/forums/topic/show-element-after-specific-paragraph/
+
+Sticky Post  https://generatepress.com/forums/topic/show-element-after-specific-paragraph/
