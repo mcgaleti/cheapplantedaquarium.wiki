@@ -45,6 +45,6 @@ It will apply to all lists that are within your post content.
     - Lossy will discard some elements of the photo, but typically in a way that the human eye won’t notice.
     - 
 
-
+**Generate Press Cool Things**
 Sticky Post
 https://generatepress.com/forums/topic/show-element-after-specific-paragraph/
